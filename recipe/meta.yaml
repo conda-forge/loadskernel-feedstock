@@ -1,10 +1,10 @@
 package:
   name: loadskernel
-  version: "2026.05"
+  version: "2026.12"
 
 source:
-  url: https://github.com/DLR-AE/LoadsKernel/archive/refs/tags/2026.05.tar.gz
-  sha256: e451a021e2519c616a7aca7354a06d5a0c668140b97abaa0795ebbc644619579
+  url: https://github.com/DLR-AE/LoadsKernel/archive/refs/tags/2026.12.tar.gz
+  sha256: 2b72ef441eacb1326ce52c78cc4a35ad0d90619a6b881b1b67aa1f659ac218f6
   # generated with curl -sL <url/to/*.tar.gz> | openssl sha256
   
 build:
@@ -26,7 +26,7 @@ requirements:
     - python >=3.12,<3.14
     - panelaero
     - matplotlib-base
-    - numpy >2.0,<2.4.0
+    - numpy
     - scipy
     - h5py
     - pytables
